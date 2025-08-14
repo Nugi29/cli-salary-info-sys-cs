@@ -1,0 +1,14 @@
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\bin\Debug\net8.0\SalarySystem.exe
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\bin\Debug\net8.0\SalarySystem.deps.json
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\bin\Debug\net8.0\SalarySystem.runtimeconfig.json
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\bin\Debug\net8.0\SalarySystem.dll
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\bin\Debug\net8.0\SalarySystem.pdb
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\obj\Debug\net8.0\SalarySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\obj\Debug\net8.0\SalarySystem.AssemblyInfoInputs.cache
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\obj\Debug\net8.0\SalarySystem.AssemblyInfo.cs
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\obj\Debug\net8.0\SalarySystem.csproj.CoreCompileInputs.cache
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\obj\Debug\net8.0\SalarySystem.dll
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\obj\Debug\net8.0\refint\SalarySystem.dll
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\obj\Debug\net8.0\SalarySystem.pdb
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\obj\Debug\net8.0\SalarySystem.genruntimeconfig.cache
+C:\Users\NUGITHA\Desktop\Testing-Projects\SalarySystem\obj\Debug\net8.0\ref\SalarySystem.dll
